@@ -1,7 +1,7 @@
 // Check Readme.md file
 
 snail = function(array) {
-    let middle = array.slice(1, array.length - 1).map(row => row.slice(1, row.length - 1))
+    const middle = array.slice(1, array.length - 1).map(row => row.slice(1, row.length - 1))
     
     const arr = [
         array[0],
