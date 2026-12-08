@@ -1,19 +1,2 @@
 // Check Readme.md file
-
-function sumTwoSmallestNumbers(numbers) {
-    let sum = 0;
-
-    sum += getSmallestElement(numbers)
-
-    if(numbers.length > 2) {
-        let removeFfirstSmallest = numbers.splice(numbers.indexOf(sum), 1)
-
-        sum += getSmallestElement(numbers)
-    }
-
-    return sum
-}
-
-function getSmallestElement(arr) {
-    return Math.min(...arr)
-}
+const sumTwoSmallestNumbers = (numbers) => numbers.sort((a, b) => a - b).slice(0, 2).reduce((acc, cur) => acc + cur, 0)
