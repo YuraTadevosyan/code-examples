@@ -1,5 +1,5 @@
 // Check Readme.md file
-function solve(s){
+const solve = (s) => {
     let upperCaseCount = 0
     let lowerCaseCount = 0
     let numbersCount = 0
