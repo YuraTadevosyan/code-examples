@@ -1,6 +1,6 @@
 // Check Readme.md file
 
-let numerals = {
+const numerals = {
     "-":"负",
     ".":"点",
     0:"零",
@@ -19,7 +19,7 @@ let numerals = {
     10000:"万"
 }
 
-function toChineseNumeral(num){
+const toChineseNumeral = (num) => {
     let result = ''
 
     if(num < 0) {
