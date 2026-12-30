@@ -1,2 +1,2 @@
 // Check Readme.md file
-const grow = (x) => x.reduce( (acc, cur) => acc * cur, 1)
+const grow = (x) => x.reduce((acc, cur) => acc * cur, 1)
